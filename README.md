@@ -34,3 +34,22 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Commit conventions
+
+Commit messages must follow a lenient [Conventional Commits](https://www.conventionalcommits.org/) format:
+
+```
+<type>[(optional scope)]: <description>
+```
+
+Valid types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, `revert`.
+
+Examples:
+
+- `feat: add button`
+- `fix(auth): handle expired token`
+- `docs: update README`
+- `chore(deps): bump next`
+
+Only the type prefix and a non-empty description are enforced. There are no limits on header length, casing, trailing periods, body, or footer. The check runs locally through a Husky `commit-msg` hook and on pull requests through GitHub Actions.
