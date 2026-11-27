@@ -1,0 +1,30 @@
+/* Block */
+.button {
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Element */
+.button__label {
+  font-weight: 600;
+}
+
+/* Modifiers */
+.button--primary {
+  background: #1a56db;
+  color: #fff;
+}
+
+.button--secondary {
+  background: transparent;
+  border-color: #1a56db;
+  color: #1a56db;
+}
+
+.button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
